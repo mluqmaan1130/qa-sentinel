@@ -1,0 +1,9 @@
+[project]
+name = "qa-sentinel"
+version = "0.1.0"
+description = "Standalone QA smoke-test agent with Slack reporting"
+requires-python = ">=3.11"
+dependencies = ["requests>=2.31"]
+
+[project.scripts]
+qa-sentinel = "qa_sentinel_agent.run_smoke:main"
