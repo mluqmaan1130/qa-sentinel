@@ -5,5 +5,8 @@ description = "Standalone QA smoke-test agent with Slack reporting"
 requires-python = ">=3.11"
 dependencies = ["requests>=2.31"]
 
+[project.optional-dependencies]
+browser = ["playwright>=1.49"]
+
 [project.scripts]
 qa-sentinel = "qa_sentinel_agent.run_smoke:main"
